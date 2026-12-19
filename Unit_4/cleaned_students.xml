@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<student_report>
+  <summary>
+    <mean>70.67</mean>
+    <min>35</min>
+    <max>95</max>
+    <count_per_branch>
+      <branch name="CSE">4</branch>
+      <branch name="DS">4</branch>
+      <branch name="IT">4</branch>
+    </count_per_branch>
+  </summary>
+  <students>
+    <student>
+      <ID>1</ID>
+      <Name>Aman</Name>
+      <Branch>CSE</Branch>
+      <Score>85</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>2</ID>
+      <Name>Priya</Name>
+      <Branch>DS</Branch>
+      <Score>92</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>4</ID>
+      <Name>Neha</Name>
+      <Branch>DS</Branch>
+      <Score>78</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>6</ID>
+      <Name>Anjali</Name>
+      <Branch>IT</Branch>
+      <Score>74</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>7</ID>
+      <Name>Rahul</Name>
+      <Branch>DS</Branch>
+      <Score>66</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>8</ID>
+      <Name>Simran</Name>
+      <Branch>CSE</Branch>
+      <Score>88</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>10</ID>
+      <Name>Pooja</Name>
+      <Branch>DS</Branch>
+      <Score>81</Score>
+      <Status>Pass</Status>
+    </student>
+    <student>
+      <ID>12</ID>
+      <Name>Arjun</Name>
+      <Branch>IT</Branch>
+      <Score>95</Score>
+      <Status>Pass</Status>
+    </student>
+  </students>
+</student_report>

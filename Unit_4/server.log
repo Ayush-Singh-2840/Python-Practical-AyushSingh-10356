@@ -1,0 +1,20 @@
+2026-12-19 10:00:00 INFO Server started
+2026-12-19 10:01:00 INFO User logged in
+2026-12-19 10:02:00 WARNING High memory usage
+2026-12-19 10:03:00 INFO Request completed
+2026-12-19 10:04:00 ERROR Database connection failed
+2026-12-19 10:05:00 INFO User logged in
+2026-12-19 10:06:00 WARNING Slow database response
+2026-12-19 10:07:00 INFO Request completed
+2026-12-19 10:08:00 ERROR Request timeout
+2026-12-19 10:09:00 INFO Backup started
+2026-12-19 10:10:00 INFO Backup completed
+2026-12-19 10:11:00 WARNING High CPU usage
+2026-12-19 10:12:00 INFO User logged out
+2026-12-19 10:13:00 ERROR File not found
+2026-12-19 10:14:00 INFO Request completed
+2026-12-19 10:15:00 WARNING High memory usage
+2026-12-19 10:16:00 INFO User logged in
+2026-12-19 10:17:00 ERROR Database connection failed
+2026-12-19 10:18:00 INFO Server restarted
+2026-12-19 10:19:00 INFO Request completed

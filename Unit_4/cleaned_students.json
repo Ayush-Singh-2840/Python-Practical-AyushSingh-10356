@@ -1,0 +1,70 @@
+{
+    "summary": {
+        "mean": 70.67,
+        "min": 35,
+        "max": 95,
+        "count_per_branch": {
+            "CSE": 4,
+            "DS": 4,
+            "IT": 4
+        }
+    },
+    "students": [
+        {
+            "ID": 1,
+            "Name": "Aman",
+            "Branch": "CSE",
+            "Score": 85,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Priya",
+            "Branch": "DS",
+            "Score": 92,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Neha",
+            "Branch": "DS",
+            "Score": 78,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Anjali",
+            "Branch": "IT",
+            "Score": 74,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Rahul",
+            "Branch": "DS",
+            "Score": 66,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Simran",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Pooja",
+            "Branch": "DS",
+            "Score": 81,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Arjun",
+            "Branch": "IT",
+            "Score": 95,
+            "Status": "Pass"
+        }
+    ]
+}
